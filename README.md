@@ -24,10 +24,13 @@
 
 ![Rust](https://img.shields.io/badge/Rust-1E2A4A?style=for-the-badge&logo=rust&logoColor=white)
 ![Nix](https://img.shields.io/badge/Nix-1E2A4A?style=for-the-badge&logo=nixos&logoColor=white)
+![C](https://img.shields.io/badge/C-1E2A4A?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-1E2A4A?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1E2A4A?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-1E2A4A?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-1E2A4A?style=for-the-badge)
+![COBOL](https://img.shields.io/badge/COBOL-1E2A4A?style=for-the-badge)
+![Verse](https://img.shields.io/badge/Verse-1E2A4A?style=for-the-badge&logo=epicgames&logoColor=white)
 
 ![NixOS](https://img.shields.io/badge/NixOS-2B4A8C?style=for-the-badge&logo=nixos&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-2B4A8C?style=for-the-badge&logo=kalilinux&logoColor=white)
