@@ -28,6 +28,8 @@
 ![C](https://img.shields.io/badge/C-1E2A4A?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-1E2A4A?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1E2A4A?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-1E2A4A?style=for-the-badge&logo=php&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-1E2A4A?style=for-the-badge&logo=html5&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-1E2A4A?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-1E2A4A?style=for-the-badge)
 ![Assembly x86](https://img.shields.io/badge/Assembly_x86-1E2A4A?style=for-the-badge)
