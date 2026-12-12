@@ -5,6 +5,7 @@
 ## Hi, I'm Foret_Sereine 👋
 
 - 🐧 NixOS on my main PC, Kali on the laptop, Debian on my homelab servers
+- 🎮 Made games with Unreal Engine
 - 🎬 Video edits in my free time
 - 🤖 Building most of my projects with Claude
 - 🏭 Way too many hours in Satisfactory, and Minecraft PvP on the side
@@ -31,6 +32,8 @@
 ![NixOS](https://img.shields.io/badge/NixOS-2B4A8C?style=for-the-badge&logo=nixos&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-2B4A8C?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Debian](https://img.shields.io/badge/Debian-2B4A8C?style=for-the-badge&logo=debian&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-2B4A8C?style=for-the-badge&logo=unrealengine&logoColor=white)
+![Adobe Creative Cloud](https://img.shields.io/badge/Adobe_Creative_Cloud-2B4A8C?style=for-the-badge&logo=adobecreativecloud&logoColor=white)
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-2B4A8C?style=for-the-badge&logo=davinciresolve&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-2B4A8C?style=for-the-badge&logo=claude&logoColor=white)
 
