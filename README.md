@@ -9,6 +9,7 @@
 - 🎬 Video edits in my free time
 - 🤖 Building most of my projects with Claude
 - 🏭 Way too many hours in Satisfactory, and Minecraft PvP on the side
+- 📺 Love way too much anime
 - 💙 Akane Kurokawa supremacy
 
 ## 🌹 Featured projects
