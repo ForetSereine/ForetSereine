@@ -28,7 +28,9 @@
 ![C++](https://img.shields.io/badge/C++-1E2A4A?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1E2A4A?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-1E2A4A?style=for-the-badge&logo=gnubash&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-1E2A4A?style=for-the-badge)
+![Shell](https://img.shields.io/badge/Shell-1E2A4A?style=for-the-badge)
+![Assembly x86](https://img.shields.io/badge/Assembly_x86-1E2A4A?style=for-the-badge)
+![Assembly ARM](https://img.shields.io/badge/Assembly_ARM-1E2A4A?style=for-the-badge&logo=arm&logoColor=white)
 ![COBOL](https://img.shields.io/badge/COBOL-1E2A4A?style=for-the-badge)
 ![Verse](https://img.shields.io/badge/Verse-1E2A4A?style=for-the-badge&logo=epicgames&logoColor=white)
 
