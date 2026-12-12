@@ -1,16 +1,49 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Foret_Sereine: Linux nerd by day, video editor by night." width="100%">
+</p>
 
-<!--
-**ForetSereine/ForetSereine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Foret_Sereine 👋
 
-Here are some ideas to get you started:
+- 🐧 NixOS on my main PC, Kali on the laptop, Debian on my homelab servers
+- 🎬 Video edits in my free time
+- 🤖 Building most of my projects with Claude
+- 🏭 Way too many hours in Satisfactory, and Minecraft PvP on the side
+- 💙 Akane Kurokawa supremacy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌹 Featured projects
+
+| Project | What it does |
+|---|---|
+| [nixos-config](https://github.com/ForetSereine/ForetSereine-nixos-config) | NixOS that looks and feels like Kali Linux: Kali's XFCE desktop, ~270 Kali tools, Secure Boot, dual boot |
+| [flowscale-improved](https://github.com/ForetSereine/flowscale-improved) | Open-source frame generation and upscaling for Windows, with a rewritten frame-generation algorithm |
+| [passerel-wol-ssh](https://github.com/ForetSereine/passerel-wol-ssh) | Wake a PC remotely and SSH into it through a hardened Debian gateway (plus a tiny Wake-on-LAN sender in assembly) |
+| [craftlink](https://github.com/ForetSereine/craftlink) | Dynamic Link for ArtCraft: FilmCraft ↔ EffectCraft round trips, written in Rust |
+
+## 🛠️ What I use
+
+![Rust](https://img.shields.io/badge/Rust-1E2A4A?style=for-the-badge&logo=rust&logoColor=white)
+![Nix](https://img.shields.io/badge/Nix-1E2A4A?style=for-the-badge&logo=nixos&logoColor=white)
+![C++](https://img.shields.io/badge/C++-1E2A4A?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1E2A4A?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-1E2A4A?style=for-the-badge&logo=gnubash&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-1E2A4A?style=for-the-badge)
+
+![NixOS](https://img.shields.io/badge/NixOS-2B4A8C?style=for-the-badge&logo=nixos&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-2B4A8C?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-2B4A8C?style=for-the-badge&logo=debian&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-2B4A8C?style=for-the-badge&logo=davinciresolve&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-2B4A8C?style=for-the-badge&logo=claude&logoColor=white)
+
+## 🐍 My contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ForetSereine/ForetSereine/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ForetSereine/ForetSereine/output/github-snake.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/ForetSereine/ForetSereine/output/github-snake.svg">
+</picture>
+
+## 💬 Find me
+
+[![Discord](https://img.shields.io/badge/Discord-foret__sereine-1E2A4A?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1169308009239945310)
+
+<p align="center"><i>If it boots, I can break it.</i></p>
