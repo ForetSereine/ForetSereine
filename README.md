@@ -20,6 +20,7 @@
 | [flowscale-improved](https://github.com/ForetSereine/flowscale-improved) | Open-source frame generation and upscaling for Windows, with a rewritten frame-generation algorithm |
 | [passerel-wol-ssh](https://github.com/ForetSereine/passerel-wol-ssh) | Wake a PC remotely and SSH into it through a hardened Debian gateway (plus a tiny Wake-on-LAN sender in assembly) |
 | [craftlink](https://github.com/ForetSereine/craftlink) | Dynamic Link for ArtCraft: FilmCraft ↔ EffectCraft round trips, written in Rust |
+| [artcraft-claude-mcp](https://github.com/ForetSereine/artcraft-claude-mcp) | Edit videos with Claude live inside FilmCraft and EffectCraft: bridge-mode launchers, Claude Desktop config and troubleshooting for their built-in MCP servers |
 | [foret-homelab](https://github.com/ForetSereine/foret-homelab) | MCP server that lets Claude run my homelab from Claude Desktop: one-call dashboard, Docker, SMART, RAID, Restic backups and Wake-on-LAN over SSH, with low-token outputs |
 
 ## 🛠️ What I use
